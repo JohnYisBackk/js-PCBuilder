@@ -737,6 +737,34 @@ saveBuildBtn.addEventListener("click", () => {
   alert("Your build has been saved. Enjoy! ❤️");
 });
 
+document.addEventListener(
+  "error",
+  (event) => {
+    const image = event.target;
+
+    if (!(image instanceof HTMLImageElement)) return;
+
+    const path = image.getAttribute("src") || "";
+
+    if (!path.startsWith("assets/components/")) return;
+
+    const categoryId = path.split("/")[2];
+
+    const category = CATEGORIES.find((category) => category.id === categoryId);
+
+    if (!category) return;
+
+    const icon = document.createElement("i");
+    icon.className = "component-image-fallback";
+    icon.setAttribute("data-lucide", category.icon);
+
+    image.replaceWith(icon);
+
+    lucide.createIcons();
+  },
+  true,
+);
+
 /* ========================================== */
 /* INITIALIZE APP */
 /* ========================================== */

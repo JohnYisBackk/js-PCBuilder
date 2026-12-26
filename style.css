@@ -1834,6 +1834,31 @@ body.light-mode .continue-building-btn {
 }
 
 /* ========================================== */
+/* COMPONENT IMAGE FALLBACK */
+/* ========================================== */
+
+.component-image-fallback {
+  color: #0d9488;
+
+  flex-shrink: 0;
+}
+
+.component-image .component-image-fallback {
+  width: 64px;
+  height: 64px;
+}
+
+.build-item-image .component-image-fallback {
+  width: 26px;
+  height: 26px;
+}
+
+.modal-component-image .component-image-fallback {
+  width: 32px;
+  height: 32px;
+}
+
+/* ========================================== */
 /* MODAL ANIMATIONS */
 /* ========================================== */
 
