@@ -6,7 +6,7 @@ PCBuilder allows users to explore hardware components, create custom PC builds, 
 
 ## 🌐 Live Demo
 
-[Launch PCBuilder]()
+[Launch PCBuilder](https://johnyisbackk.github.io/js-PCBuilder/)
 
 ## 📸 Preview
 
