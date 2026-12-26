@@ -1,0 +1,1652 @@
+[
+  {
+    "id": 1,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 9800X3D",
+    "brand": "AMD",
+    "price": 459,
+    "image": "assets/components/cpu/01-amd-ryzen-7-9800x3d.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 8,
+      "baseClockGHz": 4.7,
+      "boostClockGHz": 5.2,
+      "tdpWatts": 120
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/7e2d17b7b777f8b56e1b5119aa97be20.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/fPyH99/amd-ryzen-7-9800x3d-47-ghz-8-core-processor-100-1000001084wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 2,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 7800X3D",
+    "brand": "AMD",
+    "price": 349,
+    "image": "assets/components/cpu/02-amd-ryzen-7-7800x3d.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 8,
+      "baseClockGHz": 4.2,
+      "boostClockGHz": 5,
+      "tdpWatts": 120
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/f0e0e59d75066ec825667b71c31e3c83.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/3hyH99/amd-ryzen-7-7800x3d-42-ghz-8-core-processor-100-100000910wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 3,
+    "category": "cpu",
+    "name": "AMD Ryzen 5 7600X",
+    "brand": "AMD",
+    "price": 179,
+    "image": "assets/components/cpu/03-amd-ryzen-5-7600x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 6,
+      "baseClockGHz": 4.7,
+      "boostClockGHz": 5.3,
+      "tdpWatts": 105
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/fd6305088c9d16d59017b380fb9c408a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/66C48d/amd-ryzen-5-7600x-47-ghz-6-core-processor-100-100000593wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 4,
+    "category": "cpu",
+    "name": "AMD Ryzen 5 9600X",
+    "brand": "AMD",
+    "price": 219,
+    "image": "assets/components/cpu/04-amd-ryzen-5-9600x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 6,
+      "baseClockGHz": 3.9,
+      "boostClockGHz": 5.4,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/8a0df381931efb7323f458cfc42260f8.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/4r4Zxr/amd-ryzen-5-9600x-39-ghz-6-core-processor-100-100001405wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 5,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 7700X",
+    "brand": "AMD",
+    "price": 249,
+    "image": "assets/components/cpu/05-amd-ryzen-7-7700x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 8,
+      "baseClockGHz": 4.5,
+      "boostClockGHz": 5.4,
+      "tdpWatts": 105
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/6d3fb7600f26fb1e94e8b0c1a99e0bfa.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/WfqPxr/amd-ryzen-7-7700x-45-ghz-8-core-processor-100-100000591wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 6,
+    "category": "cpu",
+    "name": "AMD Ryzen 9 9950X3D",
+    "brand": "AMD",
+    "price": 689,
+    "image": "assets/components/cpu/06-amd-ryzen-9-9950x3d.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 16,
+      "baseClockGHz": 4.3,
+      "boostClockGHz": 5.7,
+      "tdpWatts": 170
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/c091adac8120c424d3fcf03bec914302.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Pk62FT/amd-ryzen-9-9950x3d-43-ghz-16-core-processor-100-100000719wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 7,
+    "category": "cpu",
+    "name": "AMD Ryzen 5 5500",
+    "brand": "AMD",
+    "price": 79,
+    "image": "assets/components/cpu/07-amd-ryzen-5-5500.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "baseClockGHz": 3.6,
+      "boostClockGHz": 4.2,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/49fca908d8863ded4df790bd3af6bc12.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/yq2WGX/amd-ryzen-5-5500-36-ghz-6-core-processor-100-100000457box",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 8,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 9700X",
+    "brand": "AMD",
+    "price": 299,
+    "image": "assets/components/cpu/08-amd-ryzen-7-9700x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "cores": 8,
+      "baseClockGHz": 3.8,
+      "boostClockGHz": 5.5,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/a0f5a161d8c7ff3c6b0827423537a029.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/YMzXsY/amd-ryzen-7-9700x-38-ghz-8-core-processor-100-100001404wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 9,
+    "category": "cpu",
+    "name": "AMD Ryzen 5 5600X",
+    "brand": "AMD",
+    "price": 129,
+    "image": "assets/components/cpu/09-amd-ryzen-5-5600x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "baseClockGHz": 3.7,
+      "boostClockGHz": 4.6,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/3ef757133d38ac40afe75da691ba7d60.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/g94BD3/amd-ryzen-5-5600x-37-ghz-6-core-processor-100-100000065box",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 10,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 5800X",
+    "brand": "AMD",
+    "price": 159,
+    "image": "assets/components/cpu/10-amd-ryzen-7-5800x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "baseClockGHz": 3.8,
+      "boostClockGHz": 4.7,
+      "tdpWatts": 105
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/9b4cefb2e43f2c358f3a97a31e1be90b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/qtvqqs/amd-ryzen-7-5800x-38-ghz-8-core-processor-100-100000063wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 11,
+    "category": "cpu",
+    "name": "Intel Core i7-14700K",
+    "brand": "Intel",
+    "price": 329,
+    "image": "assets/components/cpu/11-intel-core-i7-14700k.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "baseClockGHz": 3.4,
+      "boostClockGHz": 5.6,
+      "tdpWatts": 125
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/c3e5d01cec2fa20b6f47fe8a400c08d6.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/BmWJ7P/intel-core-i7-14700k-34-ghz-20-core-processor-bx8071514700k",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 12,
+    "category": "cpu",
+    "name": "Intel Core i9-14900K",
+    "brand": "Intel",
+    "price": 449,
+    "image": "assets/components/cpu/12-intel-core-i9-14900k.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "baseClockGHz": 3.2,
+      "boostClockGHz": 6,
+      "tdpWatts": 125
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/c9117c605854e9387e57cd69ebca2415.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/ZLjRsY/intel-core-i9-14900k-32-ghz-24-core-processor-bx8071514900k",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 13,
+    "category": "cpu",
+    "name": "Intel Core i5-12400F",
+    "brand": "Intel",
+    "price": 109,
+    "image": "assets/components/cpu/13-intel-core-i5-12400f.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "baseClockGHz": 2.5,
+      "boostClockGHz": 4.4,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/5fe3c9cc8cbaaa4aa52aed7389d2cc10.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/pQNxFT/intel-core-i5-12400f-25-ghz-6-core-processor-bx8071512400f",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 14,
+    "category": "cpu",
+    "name": "AMD Ryzen 7 5700X",
+    "brand": "AMD",
+    "price": 149,
+    "image": "assets/components/cpu/14-amd-ryzen-7-5700x.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "baseClockGHz": 3.4,
+      "boostClockGHz": 4.6,
+      "tdpWatts": 65
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/a0931f2db7bb9c37a199429c85a0d2e1.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/JmhFf7/amd-ryzen-7-5700x-34-ghz-8-core-processor-100-100000926wof",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 15,
+    "category": "cpu",
+    "name": "Intel Core Ultra 7 265K",
+    "brand": "Intel",
+    "price": 279,
+    "image": "assets/components/cpu/15-intel-core-ultra-7-265k.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1851",
+      "cores": 20,
+      "baseClockGHz": 3.9,
+      "boostClockGHz": 5.5,
+      "tdpWatts": 125
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/19fb12d5828d3ae540e91eefa4160b79.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/mBsV3C/intel-core-ultra-7-265k-39-ghz-20-core-processor-bx80768265k",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 16,
+    "category": "gpu",
+    "name": "NVIDIA RTX 4090 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 1599,
+    "image": "assets/components/gpu/16-nvidia-rtx-4090-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 4090",
+      "vramGB": 24,
+      "lengthMM": 304,
+      "boostClockMHz": 2520
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/07ff8dc03a65e34edc811c97d838af9a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/BCGbt6/nvidia-founders-edition-geforce-rtx-4090-24-gb-video-card-900-1g136-2530-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 17,
+    "category": "gpu",
+    "name": "NVIDIA RTX 5090 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 2199,
+    "image": "assets/components/gpu/17-nvidia-rtx-5090-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 5090",
+      "vramGB": 32,
+      "lengthMM": 304,
+      "boostClockMHz": 2407
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/6b0f4a7c280559e287c8a35ed24da423.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/QD2j4D/nvidia-founders-edition-geforce-rtx-5090-32-gb-video-card-geforce-rtx-5090-founders-edition",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 18,
+    "category": "gpu",
+    "name": "NVIDIA RTX 5080 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 1099,
+    "image": "assets/components/gpu/18-nvidia-rtx-5080-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 5080",
+      "vramGB": 16,
+      "lengthMM": 304,
+      "boostClockMHz": 2620
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/827dd8b562ba551d7e5e6376c153e4e0.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/87WmP6/nvidia-founders-edition-geforce-rtx-5080-16-gb-video-card-900-1g144-2545-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 19,
+    "category": "gpu",
+    "name": "NVIDIA RTX 4070 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 549,
+    "image": "assets/components/gpu/19-nvidia-rtx-4070-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 4070",
+      "vramGB": 12,
+      "lengthMM": 244,
+      "boostClockMHz": 2480
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/8258cfebf744bbf8e9d175944093d490.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/K688TW/nvidia-founders-edition-geforce-rtx-4070-12-gb-video-card-900-1g141-2544-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 20,
+    "category": "gpu",
+    "name": "NVIDIA RTX 4080 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 999,
+    "image": "assets/components/gpu/20-nvidia-rtx-4080-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 4080",
+      "vramGB": 16,
+      "lengthMM": 304,
+      "boostClockMHz": 2510
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/414goNzSLaL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/6nWzK8/nvidia-founders-edition-geforce-rtx-4080-16-gb-video-card-900-1g136-2560-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 21,
+    "category": "gpu",
+    "name": "NVIDIA RTX 4070 SUPER Founders Edition",
+    "brand": "NVIDIA",
+    "price": 599,
+    "image": "assets/components/gpu/21-nvidia-rtx-4070-super-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 4070 SUPER",
+      "vramGB": 12,
+      "lengthMM": 244,
+      "boostClockMHz": 2480
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/42c230daa7a42426b3025984bf3418bd.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/QHDQzy/nvidia-founders-edition-geforce-rtx-4070-super-12-gb-video-card-900-1g141-2534-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 22,
+    "category": "gpu",
+    "name": "NVIDIA RTX 3080 10GB Founders Edition",
+    "brand": "NVIDIA",
+    "price": 389,
+    "image": "assets/components/gpu/22-nvidia-rtx-3080-10gb-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 3080 10GB",
+      "vramGB": 10,
+      "lengthMM": 285,
+      "boostClockMHz": 1710
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/71def5c09fd2c9eae67e254c191d84cb.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/RnDkcf/nvidia-geforce-rtx-3080-10-gb-founders-edition-video-card-9001g1332530000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 23,
+    "category": "gpu",
+    "name": "NVIDIA RTX 3070 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 279,
+    "image": "assets/components/gpu/23-nvidia-rtx-3070-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 3070",
+      "vramGB": 8,
+      "lengthMM": 242,
+      "boostClockMHz": 1730
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/7b87f1151133cd104c83a41914b02457.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/m8pmP6/nvidia-geforce-rtx-3070-8-gb-founders-edition-video-card-9001g1422510000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 24,
+    "category": "gpu",
+    "name": "NVIDIA RTX 3090 Founders Edition",
+    "brand": "NVIDIA",
+    "price": 699,
+    "image": "assets/components/gpu/24-nvidia-rtx-3090-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 3090",
+      "vramGB": 24,
+      "lengthMM": 313,
+      "boostClockMHz": 1695
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/92cbadd076b73b8b49cbd01c2b1429be.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/PFVG3C/nvidia-geforce-rtx-3090-24-gb-founders-edition-video-card-900-1g136-2510-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 25,
+    "category": "gpu",
+    "name": "NVIDIA RTX 3060 Ti Founders Edition",
+    "brand": "NVIDIA",
+    "price": 229,
+    "image": "assets/components/gpu/25-nvidia-rtx-3060-ti-founders-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "GeForce RTX 3060 Ti",
+      "vramGB": 8,
+      "lengthMM": 242,
+      "boostClockMHz": 1670
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/48eea8a717330fc5dd5856b1fae65042.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/wvgQzy/nvidia-geforce-rtx-3060-ti-8-gb-founders-edition-video-card-900-1g142-2520-000",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 26,
+    "category": "gpu",
+    "name": "PowerColor Radeon RX 7800 XT RX7800XT 16G-P",
+    "brand": "PowerColor",
+    "price": 479,
+    "image": "assets/components/gpu/26-powercolor-radeon-rx-7800-xt-rx7800xt-16g-p.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "Radeon RX 7800 XT",
+      "vramGB": 16,
+      "lengthMM": 260,
+      "boostClockMHz": 2430
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/31qVw5Tk98L.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/KBqNnQ/powercolor-rx7800xt-16g-p-radeon-rx-7800-xt-16-gb-video-card-rx7800xt-16g-p",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 27,
+    "category": "gpu",
+    "name": "ASRock Radeon RX 7900 XTX Phantom Gaming OC",
+    "brand": "ASRock",
+    "price": 899,
+    "image": "assets/components/gpu/27-asrock-radeon-rx-7900-xtx-phantom-gaming-oc.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "Radeon RX 7900 XTX",
+      "vramGB": 24,
+      "lengthMM": 330,
+      "boostClockMHz": 2615
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/d3d588536b23037ec14a155a67de9e4a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/gCBG3C/asrock-phantom-gaming-oc-radeon-rx-7900-xtx-24-gb-video-card-rx7900xtx-pg-24go",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 28,
+    "category": "gpu",
+    "name": "XFX Radeon RX 6700 XT Speedster SWFT 309",
+    "brand": "XFX",
+    "price": 289,
+    "image": "assets/components/gpu/28-xfx-radeon-rx-6700-xt-speedster-swft-309.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "Radeon RX 6700 XT",
+      "vramGB": 12,
+      "lengthMM": 304,
+      "boostClockMHz": 2581
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/41Gcn+794SS.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/RFGbt6/xfx-radeon-rx-6700-xt-12-gb-speedster-swft-309-video-card-rx-67xtyjfdv",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 29,
+    "category": "gpu",
+    "name": "Asus Radeon RX 7600 DUAL EVO OC",
+    "brand": "Asus",
+    "price": 229,
+    "image": "assets/components/gpu/29-asus-radeon-rx-7600-dual-evo-oc.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "Radeon RX 7600",
+      "vramGB": 8,
+      "lengthMM": 229,
+      "boostClockMHz": 2715
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/414SnAcfbtL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/yYpQzy/asus-dual-evo-oc-radeon-rx-7600-8-gb-video-card-dual-rx7600-o8g-evo",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 30,
+    "category": "gpu",
+    "name": "Intel Arc B580 Limited Edition",
+    "brand": "Intel",
+    "price": 259,
+    "image": "assets/components/gpu/30-intel-arc-b580-limited-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "chipset": "Arc B580",
+      "vramGB": 12,
+      "lengthMM": 272,
+      "boostClockMHz": null
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/4d6582f8f760f3da54b0dc4f85a816d4.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Kt62FT/intel-limited-edition-arc-b580-12-gb-video-card-31p06hb0ba",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 31,
+    "category": "motherboard",
+    "name": "Asus PRIME B650-PLUS WIFI",
+    "brand": "Asus",
+    "price": 159,
+    "image": "assets/components/motherboard/31-asus-prime-b650-plus-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 192
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/3ed831f2c6b1c74abe73d5c4d40bd306.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/KtcgXL/asus-prime-b650-plus-wifi-atx-am5-motherboard-prime-b650-plus-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 32,
+    "category": "motherboard",
+    "name": "MSI B650 GAMING PLUS WIFI",
+    "brand": "MSI",
+    "price": 169,
+    "image": "assets/components/motherboard/32-msi-b650-gaming-plus-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 192
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ff33ebb87ed9f5fa5f9c54d6d316ae82.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/szfxFT/msi-b650-gaming-plus-wifi-atx-am5-motherboard-b650-gaming-plus-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 33,
+    "category": "motherboard",
+    "name": "MSI MAG B650 TOMAHAWK WIFI",
+    "brand": "MSI",
+    "price": 189,
+    "image": "assets/components/motherboard/33-msi-mag-b650-tomahawk-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 256
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/dc9235e0d8052745493eb900bb9df6f6.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/LwNxFT/msi-mag-b650-tomahawk-wifi-atx-am5-motherboard-mag-b650-tomahawk-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 34,
+    "category": "motherboard",
+    "name": "MSI PRO Z890-P WIFI",
+    "brand": "MSI",
+    "price": 189,
+    "image": "assets/components/motherboard/34-msi-pro-z890-p-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 256
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/3b787e7524b2e464c1fd53821e480fd5.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/C9hv6h/msi-pro-z890-p-wifi-atx-lga1851-motherboard-pro-z890-p-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 35,
+    "category": "motherboard",
+    "name": "Asus PRIME B550M-A WIFI II",
+    "brand": "Asus",
+    "price": 109,
+    "image": "assets/components/motherboard/35-asus-prime-b550m-a-wifi-ii.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "formFactor": "Micro ATX",
+      "memoryType": "DDR4",
+      "memorySlots": 4,
+      "maxMemoryGB": 128
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ff4b4e2c7f72b014f39f1864b19e7250.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/jQrRsY/asus-prime-b550m-a-wifi-ii-micro-atx-am4-motherboard-prime-b550m-a-wifi-ii",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 36,
+    "category": "motherboard",
+    "name": "Gigabyte B650 EAGLE AX",
+    "brand": "Gigabyte",
+    "price": 149,
+    "image": "assets/components/motherboard/36-gigabyte-b650-eagle-ax.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 192
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/51BdjazabVL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/CvcgXL/gigabyte-b650-eagle-ax-atx-am5-motherboard-b650-eagle-ax",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 37,
+    "category": "motherboard",
+    "name": "MSI B760 GAMING PLUS WIFI",
+    "brand": "MSI",
+    "price": 169,
+    "image": "assets/components/motherboard/37-msi-b760-gaming-plus-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 192
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/f22d681ccfd01238e756443a474f400b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/TxcgXL/msi-b760-gaming-plus-wifi-atx-lga1700-motherboard-b760-gaming-plus-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 38,
+    "category": "motherboard",
+    "name": "MSI PRO Z790-A MAX WIFI",
+    "brand": "MSI",
+    "price": 219,
+    "image": "assets/components/motherboard/38-msi-pro-z790-a-max-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memorySlots": 4,
+      "maxMemoryGB": 192
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/55e781311c4d62e83df9ac297a64c01a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/CsvD4D/msi-pro-z790-a-max-wifi-atx-lga1700-motherboard-pro-z790-a-max-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 39,
+    "category": "motherboard",
+    "name": "MSI B550M PRO-VDH WIFI",
+    "brand": "MSI",
+    "price": 109,
+    "image": "assets/components/motherboard/39-msi-b550m-pro-vdh-wifi.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "AM4",
+      "formFactor": "Micro ATX",
+      "memoryType": "DDR4",
+      "memorySlots": 4,
+      "maxMemoryGB": 128
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/57b4a5399dc626e9c5786f786aeb94ac.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/PDsnTW/msi-b550m-pro-vdh-wifi-micro-atx-am4-motherboard-b550m-pro-vdh-wifi",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 40,
+    "category": "motherboard",
+    "name": "Gigabyte B760M GAMING PLUS WIFI DDR4",
+    "brand": "Gigabyte",
+    "price": 139,
+    "image": "assets/components/motherboard/40-gigabyte-b760m-gaming-plus-wifi-ddr4.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "socket": "LGA1700",
+      "formFactor": "Micro ATX",
+      "memoryType": "DDR4",
+      "memorySlots": 4,
+      "maxMemoryGB": 128
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/6dcbd73f46d20ca37c1e80a00f3ef206.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/NMWJ7P/gigabyte-b760m-gaming-plus-wifi-ddr4-micro-atx-lga1700-motherboard-b760m-g-p-wifi-ddr4",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 41,
+    "category": "ram",
+    "name": "Corsair Vengeance RGB 32 GB DDR5-6000",
+    "brand": "Corsair",
+    "price": 99,
+    "image": "assets/components/ram/41-corsair-vengeance-rgb-32-gb-ddr5-6000.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6000,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 36
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/894ce2f4aaaf96e8a0cc61288f9ff27d.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/kTJp99/corsair-vengeance-rgb-32-gb-2-x-16-gb-ddr5-6000-cl36-memory-cmh32gx5m2e6000c36",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 42,
+    "category": "ram",
+    "name": "G.Skill Flare X5 32 GB DDR5-6000",
+    "brand": "G.Skill",
+    "price": 89,
+    "image": "assets/components/ram/42-g-skill-flare-x5-32-gb-ddr5-6000.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6000,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 36
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/5bfb04d855b1e501d71ef7516d5c39f7.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/pwxRsY/gskill-flare-x5-32-gb-2-x-16-gb-ddr5-6000-cl36-memory-f5-6000j3636f16gx2-fx5",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 43,
+    "category": "ram",
+    "name": "Corsair Vengeance LPX 16 GB DDR4-3200",
+    "brand": "Corsair",
+    "price": 45,
+    "image": "assets/components/ram/43-corsair-vengeance-lpx-16-gb-ddr4-3200.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR4",
+      "speedMTs": 3200,
+      "capacityGB": 16,
+      "modules": 2,
+      "casLatency": 16
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/835ab3efad1be13bbe53beef3e3c6f96.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/p6RFf7/corsair-memory-cmk16gx4m2b3200c16",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 44,
+    "category": "ram",
+    "name": "TEAMGROUP T-Create Expert 32 GB DDR5-6000",
+    "brand": "TEAMGROUP",
+    "price": 99,
+    "image": "assets/components/ram/44-teamgroup-t-create-expert-32-gb-ddr5-6000.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6000,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 30
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/41Q6UMps9NL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/H9CZxr/teamgroup-t-create-expert-32-gb-2-x-16-gb-ddr5-6000-cl30-memory-ctced532g6000hc30dc01",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 45,
+    "category": "ram",
+    "name": "G.Skill Trident Z5 RGB 64 GB DDR5-6400",
+    "brand": "G.Skill",
+    "price": 229,
+    "image": "assets/components/ram/45-g-skill-trident-z5-rgb-64-gb-ddr5-6400.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6400,
+      "capacityGB": 64,
+      "modules": 2,
+      "casLatency": 32
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/e5d0d71b07fa16cc1ac7eb3c676a7831.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/636p99/gskill-trident-z5-rgb-64-gb-2-x-32-gb-ddr5-6400-cl32-memory-f5-6400j3239g32gx2-tz5rk",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 46,
+    "category": "ram",
+    "name": "G.Skill Trident Z5 Neo RGB 32 GB DDR5-6000",
+    "brand": "G.Skill",
+    "price": 119,
+    "image": "assets/components/ram/46-g-skill-trident-z5-neo-rgb-32-gb-ddr5-6000.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6000,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 30
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/a4cecff25f58230f3fbae1903d711e49.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/CXKKHx/gskill-trident-z5-neo-rgb-32-gb-2-x-16-gb-ddr5-6000-cl30-memory-f5-6000j3038f16gx2-tz5nr",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 47,
+    "category": "ram",
+    "name": "Corsair Vengeance RGB Pro 32 GB DDR4-3600",
+    "brand": "Corsair",
+    "price": 99,
+    "image": "assets/components/ram/47-corsair-vengeance-rgb-pro-32-gb-ddr4-3600.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR4",
+      "speedMTs": 3600,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 18
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/5f09867b54e9ad932b4dd1bc767f6238.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/khmFf7/corsair-vengeance-rgb-pro-32-gb-2-x-16-gb-ddr4-3600-memory-cmw32gx4m2z3600c18",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 48,
+    "category": "ram",
+    "name": "Kingston FURY Beast 32 GB DDR5-6000",
+    "brand": "Kingston",
+    "price": 119,
+    "image": "assets/components/ram/48-kingston-fury-beast-32-gb-ddr5-6000.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR5",
+      "speedMTs": 6000,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 30
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ba87b0c925c292d22dca488e2296d258.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/q7LdnQ/kingston-fury-beast-32-gb-2-x-16-gb-ddr5-6000-cl30-memory-kf560c30bbek2-32",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 49,
+    "category": "ram",
+    "name": "G.Skill Ripjaws V 32 GB DDR4-3200",
+    "brand": "G.Skill",
+    "price": 75,
+    "image": "assets/components/ram/49-g-skill-ripjaws-v-32-gb-ddr4-3200.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR4",
+      "speedMTs": 3200,
+      "capacityGB": 32,
+      "modules": 2,
+      "casLatency": 16
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/f97fce0b44ff2447a790b0bffc74f9f3.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/kXbkcf/gskill-ripjaws-v-32-gb-2-x-16-gb-ddr4-3200-cl16-memory-f4-3200c16d-32gvk",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 50,
+    "category": "ram",
+    "name": "G.Skill Ripjaws V 16 GB DDR4-3200",
+    "brand": "G.Skill",
+    "price": 45,
+    "image": "assets/components/ram/50-g-skill-ripjaws-v-16-gb-ddr4-3200.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "memoryType": "DDR4",
+      "speedMTs": 3200,
+      "capacityGB": 16,
+      "modules": 2,
+      "casLatency": 16
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/c75eee87606a7ee1b5f90816fc5a16ea.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Cf98TW/gskill-ripjaws-v-series-16-gb-2-x-8-gb-ddr4-3200-cl16-memory-f4-3200c16d-16gvkb",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 51,
+    "category": "storage",
+    "name": "Samsung 990 Pro 2 TB",
+    "brand": "Samsung",
+    "price": 149,
+    "image": "assets/components/storage/51-samsung-990-pro-2-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 2000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/55fb148a837f9e33dfdb095188af8a74.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/34ytt6/samsung-990-pro-2-tb-m2-2280-pcie-40-x4-nvme-solid-state-drive-mz-v9p2t0bw",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 52,
+    "category": "storage",
+    "name": "Crucial P3 Plus 1 TB",
+    "brand": "Crucial",
+    "price": 59,
+    "image": "assets/components/storage/52-crucial-p3-plus-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/2830bf3ba317c794ccde742efe4304be.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/chzhP6/crucial-p3-plus-1-tb-m2-2280-nvme-solid-state-drive-ct1000p3pssd8",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 53,
+    "category": "storage",
+    "name": "Kingston NV3 1 TB",
+    "brand": "Kingston",
+    "price": 59,
+    "image": "assets/components/storage/53-kingston-nv3-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/0a0b12a29d901a2fef4cd49748f3cc54.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/tmbRsY/kingston-nv3-1-tb-m2-2280-pcie-40-x4-nvme-solid-state-drive-snv3s1000g",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 54,
+    "category": "storage",
+    "name": "Western Digital WD_Black SN850X 2 TB",
+    "brand": "Western Digital",
+    "price": 159,
+    "image": "assets/components/storage/54-western-digital-wd-black-sn850x-2-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 2000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/8e6dbae8a0f3c6572216c8758ce5a0b5.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/crKKHx/western-digital-wd_black-sn850x-2-tb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds200t2x0e",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 55,
+    "category": "storage",
+    "name": "Seagate Barracuda Compute 2 TB",
+    "brand": "Seagate",
+    "price": 69,
+    "image": "assets/components/storage/55-seagate-barracuda-compute-2-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 2000,
+      "type": "HDD",
+      "formFactor": 3.5,
+      "interface": "SATA 6.0 Gb/s"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/c7b5b7dacbecdcdd0e073b761193eef6.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/mwrYcf/seagate-barracuda-computer-2-tb-35-7200rpm-internal-hard-drive-st2000dm008",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 56,
+    "category": "storage",
+    "name": "Western Digital Black SN770 1 TB",
+    "brand": "Western Digital",
+    "price": 79,
+    "image": "assets/components/storage/56-western-digital-black-sn770-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/8fcb88c883df1ee3563538df639a08c8.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/YVytt6/western-digital-1-tb-m2-2280-nvme-solid-state-drive-wds100t3x0e",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 57,
+    "category": "storage",
+    "name": "Samsung 870 Evo 1 TB",
+    "brand": "Samsung",
+    "price": 89,
+    "image": "assets/components/storage/57-samsung-870-evo-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "SSD",
+      "formFactor": 2.5,
+      "interface": "SATA 6.0 Gb/s"
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/31ITAX-GoIL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/7nsnTW/samsung-870-evo-1-tb-25-solid-state-drive-mz-77e1t0bam",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 58,
+    "category": "storage",
+    "name": "Western Digital Blue SN580 1 TB",
+    "brand": "Western Digital",
+    "price": 69,
+    "image": "assets/components/storage/58-western-digital-blue-sn580-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/f3d3390c0b08de6bbdfecbac012c639b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/rqhv6h/western-digital-blue-sn580-1-tb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds100t3b0e",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 59,
+    "category": "storage",
+    "name": "Samsung 980 Pro 2 TB",
+    "brand": "Samsung",
+    "price": 169,
+    "image": "assets/components/storage/59-samsung-980-pro-2-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 2000,
+      "type": "SSD",
+      "formFactor": "M.2-2280",
+      "interface": "M.2 PCIe 4.0 X4"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/3b2a91588d1a28bfa1b0184fb7f1c0a1.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/f3cRsY/samsung-980-pro-2-tb-m2-2280-nvme-solid-state-drive-mz-v8p2t0bam",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 60,
+    "category": "storage",
+    "name": "Western Digital Caviar Blue 1 TB",
+    "brand": "Western Digital",
+    "price": 45,
+    "image": "assets/components/storage/60-western-digital-caviar-blue-1-tb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "capacityGB": 1000,
+      "type": "HDD",
+      "formFactor": 3.5,
+      "interface": "SATA 6.0 Gb/s"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/daf819b70eccf7fec275bd65e3fe2b6a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/MwW9TW/western-digital-internal-hard-drive-wd10ezex",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 61,
+    "category": "psu",
+    "name": "MSI MAG A750GL PCIE5",
+    "brand": "MSI",
+    "price": 109,
+    "image": "assets/components/psu/61-msi-mag-a750gl-pcie5.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 750,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/d8f4d13ba49891eb3929bdddc3d87b4b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/dbCZxr/msi-mag-a750gl-pcie5-750-w-80-gold-certified-fully-modular-atx-power-supply-mag-a750gl-pcie5",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 62,
+    "category": "psu",
+    "name": "MSI MAG A850GL PCIE5",
+    "brand": "MSI",
+    "price": 129,
+    "image": "assets/components/psu/62-msi-mag-a850gl-pcie5.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/79be60ce3783b8918a1c0940d3e4ff19.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/zF4Zxr/msi-mag-a850gl-pcie5-850-w-80-gold-certified-fully-modular-atx-power-supply-mag-a850gl-pcie5",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 63,
+    "category": "psu",
+    "name": "MSI MAG A650BN",
+    "brand": "MSI",
+    "price": 65,
+    "image": "assets/components/psu/63-msi-mag-a650bn.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 650,
+      "efficiency": "bronze",
+      "formFactor": "ATX",
+      "modular": false
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/3148f884b77b2d7abee3a3e0ad72cf73.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/8LNxFT/msi-mag-a-bn-650-w-80-bronze-certified-atx-power-supply-mag-a650bn",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 64,
+    "category": "psu",
+    "name": "Corsair RM1000e (2023)",
+    "brand": "Corsair",
+    "price": 179,
+    "image": "assets/components/psu/64-corsair-rm1000e-2023.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 1000,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ce27e414f67e9e8786401e4260bb85fa.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/fxGhP6/corsair-rm1000e-2023-1000-w-80-gold-certified-fully-modular-atx-power-supply-cp-9020264-na",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 65,
+    "category": "psu",
+    "name": "Corsair RM850x (2024)",
+    "brand": "Corsair",
+    "price": 149,
+    "image": "assets/components/psu/65-corsair-rm850x-2024.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": null,
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/1e3308cded9a7c92a8dba6b2be976bcc.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/vY4Zxr/corsair-rm850x-2024-850-w-fully-modular-atx-power-supply-cp-9020270-na",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 66,
+    "category": "psu",
+    "name": "Cooler Master MWE Gold 850 - V2",
+    "brand": "Cooler Master",
+    "price": 99,
+    "image": "assets/components/psu/66-cooler-master-mwe-gold-850-v2.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/01c5294aaa030cd889e3923906b92a10.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/tWMTwP/cooler-master-mwe-gold-850-v2-850-w-80-gold-certified-fully-modular-atx-power-supply-mpe-8501-afaag-us",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 67,
+    "category": "psu",
+    "name": "Corsair SF750 (2024)",
+    "brand": "Corsair",
+    "price": 179,
+    "image": "assets/components/psu/67-corsair-sf750-2024.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 750,
+      "efficiency": "platinum",
+      "formFactor": "SFX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/e297517330e5a91ec38e95b9377df1a0.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/TsTZxr/corsair-sf750-2024-750-w-80-platinum-certified-fully-modular-sfx-power-supply-cp-9020284",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 68,
+    "category": "psu",
+    "name": "Montech CENTURY II 850W",
+    "brand": "Montech",
+    "price": 89,
+    "image": "assets/components/psu/68-montech-century-ii-850w.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/41ehLaPDbXL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/sqbypg/montech-century-ii-850-w-80-gold-certified-fully-modular-atx-power-supply-century-ii-850w",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 69,
+    "category": "psu",
+    "name": "be quiet! Pure Power 12 M 850W",
+    "brand": "be quiet!",
+    "price": 129,
+    "image": "assets/components/psu/69-be-quiet-pure-power-12-m-850w.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": "gold",
+      "formFactor": "ATX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/58f82e34238ad2132a69775300daa503.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/4XsV3C/be-quiet-pure-power-12-m-850-w-80-gold-certified-fully-modular-atx-power-supply-bn505",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 70,
+    "category": "psu",
+    "name": "Cooler Master V850 SFX GOLD",
+    "brand": "Cooler Master",
+    "price": 439,
+    "image": "assets/components/psu/70-cooler-master-v850-sfx-gold.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "wattage": 850,
+      "efficiency": "gold",
+      "formFactor": "SFX",
+      "modular": "Full"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/bd2577c6ecabce9f78526a09410351e0.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Q36qqs/cooler-master-v850-sfx-gold-850-w-80-gold-certified-fully-modular-sfx-power-supply-mpy-8501-sfhagv-us",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 71,
+    "category": "case",
+    "name": "Montech XR",
+    "brand": "Montech",
+    "price": 85,
+    "image": "assets/components/case/71-montech-xr.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/dfa4f5783baf38a029b75e60cb883d12.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/fc88TW/montech-xr-atx-mid-tower-case-xr-b",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 72,
+    "category": "case",
+    "name": "NZXT H5 Flow (2024)",
+    "brand": "NZXT",
+    "price": 89,
+    "image": "assets/components/case/72-nzxt-h5-flow-2024.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/640e44d6b2b0264413b089545b628d0a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/bvTZxr/nzxt-h5-flow-2024-atx-mid-tower-case-cc-h52fb-01",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 73,
+    "category": "case",
+    "name": "Cooler Master MasterBox Q300L",
+    "brand": "Cooler Master",
+    "price": 49,
+    "image": "assets/components/case/73-cooler-master-masterbox-q300l.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "MicroATX Mini Tower",
+      "color": "Black",
+      "sidePanel": "Acrylic"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ec48e16ee4d6629045cfc4d71c649746.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/rnGxFT/cooler-master-masterbox-q300l-microatx-mini-tower-case-mcb-q300l-kann-s00",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 74,
+    "category": "case",
+    "name": "Corsair 4000D Airflow",
+    "brand": "Corsair",
+    "price": 95,
+    "image": "assets/components/case/74-corsair-4000d-airflow.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tinted Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/bc6e987da3fe22c616898d1d7fa3d227.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/bCYQzy/corsair-4000d-airflow-atx-mid-tower-case-cc-9011200-ww",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 75,
+    "category": "case",
+    "name": "NZXT H9 Flow (2023)",
+    "brand": "NZXT",
+    "price": 119,
+    "image": "assets/components/case/75-nzxt-h9-flow-2023.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/15fb785fb4d0995e7cc7e28a6f2271d9.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/VCpzK8/nzxt-h9-flow-atx-mid-tower-case-cm-h91fb-01",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 76,
+    "category": "case",
+    "name": "Fractal Design North",
+    "brand": "Fractal Design",
+    "price": 139,
+    "image": "assets/components/case/76-fractal-design-north.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/1977a3a3f6f1238d12ea2a555be4d7ce.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/ybNxFT/fractal-design-north-atx-mid-tower-case-fd-c-nor1c-02",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 77,
+    "category": "case",
+    "name": "HYTE Y70 Touch Infinite",
+    "brand": "HYTE",
+    "price": 399,
+    "image": "assets/components/case/77-hyte-y70-touch-infinite.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "White",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/48cf06b9156aa9e1b662b35af8eb2a3b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Tvrqqs/hyte-y70-touch-infinite-atx-mid-tower-case-cs-hyte-y70ti-ww",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 78,
+    "category": "case",
+    "name": "Fractal Design Meshify C",
+    "brand": "Fractal Design",
+    "price": 109,
+    "image": "assets/components/case/78-fractal-design-meshify-c.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tinted Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/5e077c6b1272ca2c11e4f7df6326370a.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/Y6Crxr/fractal-design-meshify-c-atx-mid-tower-case-fd-ca-mesh-c-bko-tg",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 79,
+    "category": "case",
+    "name": "Cooler Master MasterBox NR200",
+    "brand": "Cooler Master",
+    "price": 79,
+    "image": "assets/components/case/79-cooler-master-masterbox-nr200.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "Mini ITX Desktop",
+      "color": "Black",
+      "sidePanel": null
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/d31150b26d756cc5e2221e63f264e8d6.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/kd2bt6/cooler-master-masterbox-nr200-mini-itx-desktop-case-mcb-nr200-knnn-s00",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 80,
+    "category": "case",
+    "name": "Fractal Design Pop Air",
+    "brand": "Fractal Design",
+    "price": 89,
+    "image": "assets/components/case/80-fractal-design-pop-air.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "formFactor": "ATX Mid Tower",
+      "color": "Black",
+      "sidePanel": "Tempered Glass"
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/1d7438dfe855e147c0e8b3f235453b2b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/QnD7YJ/fractal-design-pop-air-atx-mid-tower-case-fd-c-poa1a-02",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 81,
+    "category": "cooler",
+    "name": "Thermalright Peerless Assassin 120 SE",
+    "brand": "Thermalright",
+    "price": 39,
+    "image": "assets/components/cooler/81-thermalright-peerless-assassin-120-se.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": 25.6
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/41hFTmi5aUL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/hYxRsY/thermalright-peerless-assassin-120-se-6617-cfm-cpu-cooler-pa120-se-d3",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 82,
+    "category": "cooler",
+    "name": "ARCTIC Liquid Freezer III Pro 360",
+    "brand": "ARCTIC",
+    "price": 89,
+    "image": "assets/components/cooler/82-arctic-liquid-freezer-iii-pro-360.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Liquid",
+      "radiatorMM": 360,
+      "noiseLevelDb": null
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/a0b2a92bb4ec2c95b5e492c9513b2c0b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/v2kqqs/arctic-liquid-freezer-iii-pro-360-77-cfm-liquid-cpu-cooler-acfre00180a",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 83,
+    "category": "cooler",
+    "name": "Cooler Master Hyper 212 Black Edition",
+    "brand": "Cooler Master",
+    "price": 29,
+    "image": "assets/components/cooler/83-cooler-master-hyper-212-black-edition.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": [
+        6.5,
+        26
+      ]
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/716d4c601ae190184020710e098e7b36.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/HyTPxr/cooler-master-hyper-212-black-edition-42-cfm-cpu-cooler-rr-212s-20pk-r1",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 84,
+    "category": "cooler",
+    "name": "Noctua NH-D15 chromax.black",
+    "brand": "Noctua",
+    "price": 119,
+    "image": "assets/components/cooler/84-noctua-nh-d15-chromax-black.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": [
+        19.2,
+        24.6
+      ]
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/51kgqhkUNuL.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/84MTwP/noctua-nh-d15-chromaxblack-8252-cfm-cpu-cooler-nh-d15-chromaxblack",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 85,
+    "category": "cooler",
+    "name": "NZXT Kraken 360",
+    "brand": "NZXT",
+    "price": 179,
+    "image": "assets/components/cooler/85-nzxt-kraken-360.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Liquid",
+      "radiatorMM": 360,
+      "noiseLevelDb": [
+        17.9,
+        30.6
+      ]
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/e71bea262e634ec0decd5847c6e4d0a1.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/D8rqqs/nzxt-kraken-360-7802-cfm-liquid-cpu-cooler-rl-kn360-b1",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 86,
+    "category": "cooler",
+    "name": "Thermalright Assassin X 120 Refined SE",
+    "brand": "Thermalright",
+    "price": 19,
+    "image": "assets/components/cooler/86-thermalright-assassin-x-120-refined-se.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": 25.6
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/29e78572835de73e133232c5e96c20e9.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/q6H7YJ/thermalright-assassin-x-120-refined-se-6617-cfm-cpu-cooler-ax120-se-d3",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 87,
+    "category": "cooler",
+    "name": "AMD Wraith Prism",
+    "brand": "AMD",
+    "price": 59,
+    "image": "assets/components/cooler/87-amd-wraith-prism.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": 42
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/00979205bfe0f63cf50f396392775b9f.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/3WfxFT/amd-wraith-prism-2800-cfm-cpu-cooler-199-999888",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 88,
+    "category": "cooler",
+    "name": "Noctua NH-D15",
+    "brand": "Noctua",
+    "price": 109,
+    "image": "assets/components/cooler/88-noctua-nh-d15.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": [
+        19.2,
+        24.6
+      ]
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/ca16d42d3e187f96c728c09183df14a7.med.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/4vzv6h/noctua-nh-d15-825-cfm-cpu-cooler-nh-d15",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 89,
+    "category": "cooler",
+    "name": "be quiet! Dark Rock Pro 5",
+    "brand": "be quiet!",
+    "price": 99,
+    "image": "assets/components/cooler/89-be-quiet-dark-rock-pro-5.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": [
+        8.9,
+        23.3
+      ]
+    },
+    "imageUrl": "https://cdna.pcpartpicker.com/static/forever/images/product/a0191a4cb06d0077eab9a260cc759c8b.256p.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/LyyH99/be-quiet-dark-rock-pro-5-cpu-cooler-bk036",
+    "imageLicense": "unverified; local development only"
+  },
+  {
+    "id": 90,
+    "category": "cooler",
+    "name": "Thermalright Assassin King SE ARGB",
+    "brand": "Thermalright",
+    "price": 79,
+    "image": "assets/components/cooler/90-thermalright-assassin-king-se-argb.jpg",
+    "imageType": "product-reference",
+    "specs": {
+      "type": "Air",
+      "radiatorMM": null,
+      "noiseLevelDb": 25.6
+    },
+    "imageUrl": "https://m.media-amazon.com/images/I/41oLozsjh1L.jpg",
+    "productUrl": "https://fr.pcpartpicker.com/product/7TddnQ/thermalright-assassin-king-se-argb-6617-cfm-cpu-cooler-ak120-se-white-argb-d6-2",
+    "imageLicense": "unverified; local development only"
+  }
+]

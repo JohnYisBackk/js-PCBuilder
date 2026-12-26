@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Build your dream PC, explore components and create your perfect setup."
+    />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+    <title>PCBuilder — Build Your Dream PC</title>
+  </head>
+  <body>
+    <!-- ========================================== -->
+    <!-- BACKGROUND EFFECTS -->
+    <!-- ========================================== -->
+
+    <div class="background-effects" aria-hidden="true">
+      <div class="glow glow-primary"></div>
+      <div class="glow glow-secondary"></div>
+      <div class="glow glow-tertiary"></div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- HEADER -->
+    <!-- ========================================== -->
+
+    <header class="header">
+      <a href="#" class="logo">
+        <i data-lucide="cpu"></i>
+        <h2>PC<span>Builder</span></h2>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="save-build-btn"
+          id="saveBuildBtn"
+          aria-label="Save build"
+        >
+          <i data-lucide="save"></i>
+          <span>Save Build</span>
+        </button>
+
+        <button
+          type="button"
+          class="reset-btn"
+          id="resetBtn"
+          aria-label="Reset all"
+        >
+          <i data-lucide="refresh-cw"></i>
+          <span>Reset</span>
+        </button>
+
+        <button
+          type="button"
+          class="theme-btn"
+          id="themeBtn"
+          aria-label="Toggle theme"
+        >
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================================== -->
+
+    <main class="main-content">
+      <section class="components-section">
+        <!-- ========================================== -->
+        <!-- SECTION HEADER -->
+        <!-- ========================================== -->
+
+        <div class="main-header">
+          <h1>Build your dream PC.</h1>
+          <p>Choose components and create your perfect setup.</p>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- CATEGORY TABS -->
+        <!-- ========================================== -->
+
+        <div class="main-components-box">
+          <div class="category-tabs">
+            <button
+              type="button"
+              class="category-tab active"
+              data-category="cpu"
+            >
+              <i data-lucide="cpu"></i>
+              <span>CPU</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="gpu">
+              <i data-lucide="gpu"></i>
+              <span>GPU</span>
+            </button>
+
+            <button
+              type="button"
+              class="category-tab"
+              data-category="motherboard"
+            >
+              <i data-lucide="circuit-board"></i>
+              <span>Motherboard</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="ram">
+              <i data-lucide="memory-stick"></i>
+              <span>RAM</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="storage">
+              <i data-lucide="database"></i>
+              <span>Storage</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="psu">
+              <i data-lucide="zap"></i>
+              <span>PSU</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="case">
+              <i data-lucide="pc-case"></i>
+              <span>Case</span>
+            </button>
+
+            <button type="button" class="category-tab" data-category="cooler">
+              <i data-lucide="fan"></i>
+              <span>Cooler</span>
+            </button>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- FILTER CONTROLS -->
+          <!-- ========================================== -->
+
+          <div class="filter-controls">
+            <div class="search-input-box">
+              <i data-lucide="search"></i>
+              <input
+                type="text"
+                class="search-input"
+                id="searchInput"
+                placeholder="Search components..."
+              />
+            </div>
+
+            <div class="select-wrapper">
+              <select id="sortSelect" aria-label="Sort components">
+                <option value="default">Sort by: Default</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name-az">Name: A-Z</option>
+                <option value="name-za">Name: Z-A</option>
+              </select>
+
+              <i data-lucide="chevron-down" class="select-arrow"></i>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- COMPONENTS GRID -->
+          <!-- ========================================== -->
+
+          <div class="components-grid" id="componentsGrid">
+            <!-- THIS WILL BE RENDERED IN JS -->
+
+            <article class="component-card" data-id="1">
+              <div class="component-image">
+                <img
+                  src="assets/components/cpu/01-amd-ryzen-7-9800x3d.jpg"
+                  alt="AMD Ryzen 7 9800X3D"
+                  loading="lazy"
+                />
+
+                <span class="selected-badge">
+                  <i data-lucide="check"></i>
+                  Selected
+                </span>
+              </div>
+
+              <div class="component-content">
+                <h3 class="component-title">AMD Ryzen 7 9800X3D</h3>
+
+                <p class="component-specs">8 Cores · Up to 5.2 GHz · AM5</p>
+
+                <div class="component-actions">
+                  <span class="component-price">€459.00</span>
+
+                  <button type="button" class="add-component-btn">
+                    <i data-lucide="plus"></i>
+                    <span>Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <aside class="build-summary">
+        <!-- ========================================== -->
+        <!-- BUILD HEADER -->
+        <!-- ========================================== -->
+
+        <div class="build-header">
+          <div class="build-title">
+            <i data-lucide="cpu"></i>
+            <h2>Your Build</h2>
+          </div>
+
+          <div class="compatibility-status" id="compatibilityStatus">
+            <i data-lucide="triangle-alert"></i>
+            <span>Compatibility pending</span>
+          </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- BUILD PROGRESS -->
+        <!-- ========================================== -->
+
+        <div class="build-progress">
+          <p class="progress-label">
+            <span id="selectedCountValue">0</span> of 8 components selected
+          </p>
+
+          <div
+            class="progress-bar"
+            id="progressBar"
+            role="progressbar"
+            aria-label="Build completion"
+            aria-valuemin="0"
+            aria-valuemax="8"
+            aria-valuenow="0"
+          >
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- SELECTED COMPONENTS -->
+        <!-- ========================================== -->
+
+        <div class="selected-components" id="selectedComponents">
+          <!-- THIS WILL BE RENDERED IN JS -->
+
+          <!-- SELECTED COMPONENT -->
+
+          <div class="build-item selected" data-category="cpu">
+            <div class="build-item-image">
+              <img
+                src="assets/components/cpu/01-amd-ryzen-7-9800x3d.jpg"
+                alt="AMD Ryzen 7 9800X3D"
+              />
+            </div>
+
+            <div class="build-item-info">
+              <span class="build-item-category">CPU</span>
+              <h3 class="build-item-name">AMD Ryzen 7 9800X3D</h3>
+            </div>
+
+            <span class="build-item-price">€459.00</span>
+
+            <button
+              type="button"
+              class="remove-component-btn"
+              aria-label="Remove CPU"
+            >
+              <i data-lucide="x"></i>
+            </button>
+          </div>
+
+          <!-- EMPTY COMPONENT -->
+
+          <div class="build-item" data-category="gpu">
+            <div class="build-item-image">
+              <i data-lucide="gpu"></i>
+            </div>
+
+            <div class="build-item-info">
+              <span class="build-item-category">GPU</span>
+              <p class="build-item-placeholder">Select component</p>
+            </div>
+
+            <button
+              type="button"
+              class="select-component-btn"
+              aria-label="Select GPU"
+            >
+              <i data-lucide="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- BUILD TOTAL -->
+        <!-- ========================================== -->
+
+        <div class="build-total">
+          <div class="total-row">
+            <h3>Estimated total</h3>
+            <strong id="buildTotalValue">€0.00</strong>
+          </div>
+
+          <p class="build-total-description" id="buildMessage">
+            Complete your build to check compatibility.
+          </p>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- BUILD ACTIONS -->
+        <!-- ========================================== -->
+
+        <div class="build-actions">
+          <button type="button" class="view-build-btn" id="viewBuildBtn">
+            <i data-lucide="eye"></i>
+            <span>View build</span>
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- BUILD DETAILS MODAL -->
+    <!-- ========================================== -->
+
+    <div class="build-modal" id="buildModal" hidden>
+      <div
+        class="build-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <!-- MODAL HEADER -->
+
+        <div class="modal-header">
+          <div class="modal-title">
+            <i data-lucide="cpu"></i>
+
+            <div>
+              <h2 id="modalTitle">Your PC Build</h2>
+              <p>
+                <span id="modalSelectedCount">1</span> of 8 components selected
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="close-modal-btn"
+            id="closeModalBtn"
+            aria-label="Close build details"
+          >
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <!-- MODAL COMPONENTS -->
+
+        <div class="modal-components" id="modalComponents">
+          <!-- THIS WILL BE RENDERED IN JS -->
+
+          <article class="modal-component">
+            <div class="modal-component-image">
+              <img
+                src="assets/components/cpu/01-amd-ryzen-7-9800x3d.jpg"
+                alt="AMD Ryzen 7 9800X3D"
+              />
+            </div>
+
+            <div class="modal-component-info">
+              <span class="modal-component-category">CPU</span>
+              <h3>AMD Ryzen 7 9800X3D</h3>
+
+              <p>8 Cores · 5.2 GHz · AM5</p>
+            </div>
+
+            <strong class="modal-component-price">€459.00</strong>
+          </article>
+        </div>
+
+        <!-- MODAL COMPATIBILITY -->
+
+        <div class="modal-compatibility" id="modalCompatibility">
+          <i data-lucide="triangle-alert"></i>
+
+          <div>
+            <h3>Compatibility pending</h3>
+            <p>Select a CPU, motherboard and RAM to check compatibility.</p>
+          </div>
+        </div>
+
+        <!-- MODAL TOTAL -->
+
+        <div class="modal-total">
+          <span>Estimated total</span>
+          <strong id="modalBuildTotal">€459.00</strong>
+        </div>
+
+        <!-- MODAL ACTIONS -->
+
+        <div class="modal-actions">
+          <button
+            type="button"
+            class="continue-building-btn"
+            id="continueBuildingBtn"
+          >
+            <i data-lucide="arrow-left"></i>
+            <span>Continue building</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
